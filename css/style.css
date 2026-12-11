@@ -1,0 +1,94 @@
+@charset "UTF-8";
+
+@media (max-width: 768px) {
+    .wrapper {
+        padding: 0 5%;
+    }
+    h1 {
+        font-size: 20px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    h3 {
+        font-size: 16px;
+    }
+
+    h4 {
+        font-size: 15px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+}
+
+html {
+    font-size: 100%;
+}
+
+.m-plus-rounded-1c-regular {
+  font-family: "M PLUS Rounded 1c", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.logo {
+    width: 210px;
+    margin-top: 14px;
+}
+
+body {
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+    line-height: 1.7;
+    background-color: #FDF1EC;
+}
+
+img {
+    max-width: 100%;
+}
+
+.wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 4%;
+    margin-bottom: 80px;
+}
+
+h1 {
+    color: #43303E;
+}
+
+h2 {
+    color: #D94F5C;
+}
+
+h3{
+    color: #43303E;
+}
+
+h4{
+    color: #43303E
+}
+
+p {
+    color: #43303E;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.title {
+    text-align: center;
+}
+
+.name {
+    text-align: right;
+    color: #F2A03D;
+}
+
+.kansya {
+    text-align: center;
+    color: #F2A03D;
+}
